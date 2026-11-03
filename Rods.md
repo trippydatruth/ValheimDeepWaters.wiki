@@ -25,7 +25,7 @@ and must be repaired where it was crafted.
 
 Every rod upgrades to level 4 at its crafting station, like vanilla gear. Each level adds cast distance, line,
 line strength, reel speed, power, hook bonus and durability, and eases reeling stamina; a fully upgraded rod sits
-about halfway to the next one. Upgrades cost fish materials (see below), the line of the rod's era (leather
+about halfway to the next one. Upgrades cost fish materials (see [[Your catch, materials and dishes|Your-Catch]]), the line of the rod's era (leather
 scraps, deer hide, linen, jute, morgen sinew, moose sinew) and some of each biome's oddments: greydwarf eyes,
 obsidian, tar, deathsquito needles, sap, charred bone, celestial feathers. The last level also needs a
 **Trophy Fin**. The tooltip shows the rod's stats at its level.

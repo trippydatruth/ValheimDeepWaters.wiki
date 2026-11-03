@@ -1,10 +1,12 @@
 A fishing overhaul for Valheim. Fish swim up to your bait, nibble, and then bite, just like vanilla, but now you play the fight with
-line tension, drag, and stamina. There are rods for every era, hook sizes, bait you gather from the world,
-buffs, trophies, and a catch log.
+line tension, drag, and stamina. There are rods for every era, a tackle screen with reels, lines, floats, hooks and
+weights, bait you gather from the world, spear fishing, buffs, trophies, and a catch log.
 
 Requires BepInEx 5 and Jötunn 2.30 or newer. Built for Valheim 1.0.20.
 
-![Setting the hook: the rod bends, the tension gauge, line out and the drag dial](https://raw.githubusercontent.com/trippydatruth/ValheimDeepWaters/main/docs/screenshots/hook-set.jpg)
+![A fish on: the rod bends, with the tension gauge, line out and the drag dial](https://raw.githubusercontent.com/trippydatruth/ValheimDeepWaters/main/docs/screenshots/fight.jpg)
+
+> This wiki follows the latest version on GitHub. The tackle screen with reels, lines and floats, the hook kinds, spear fishing, coolers, Hildir's recipes and the mead bases come in the next release.
 
 ## Features
 
@@ -13,18 +15,21 @@ Requires BepInEx 5 and Jötunn 2.30 or newer. Built for Valheim 1.0.20.
 - Fish you can see swim up to your bait, nibble the float, then bite. Strike too early and you spook them;
   make noise and they flee
 - A real fight: line tension, drag on the mouse wheel, sideways runs, leaps and snapped lines
-- Twelve rods, one for each era plus special ones, that wear out with use and upgrade to level 4, and hooks in eight kinds
-- Bait from the world: worms, grubs, flies, leeches and baitfish
-- A tackle panel under the inventory (drag it anywhere) with slots for your rod, bait, hook, weight and leader;
-  the rod in its slot takes no inventory space
+- Twelve rods, one for each era plus special ones, that wear out with use and upgrade to level 4
+- A tackle screen beside the inventory with the whole rod pictured and eight slots - rod, reel, line, float, hook,
+  bait or lure, weight and leader - and three loadouts you can swap between; the rod in its slot takes no space
+- Reels, lines and floats for every era, and hooks in six sizes and four kinds: J, circle (sets itself), EWG
+  (holds big fish) and treble (soft baits, on the bottom)
+- Bait from the world: worms, grubs, flies, leeches and baitfish, and baits you make, each with its own model
 - Weights and leaders: every fish feeds at its own depth, so set your leader to fish the depth you want, or fish the
   bottom with a weight, a Texas rig or a Carolina rig. Light weights get dragged about by waves and storms
-- Tackle boxes in four tiers: carry your tackle in your hand, open it anywhere, set it down as a chest
-- Coolers in three tiers that keep your catch fresh: fresh fish sell for more and clean into more (next release)
+- Tackle boxes in seven tiers (four crafted, three from Hildir): carry your tackle in your hand, open it anywhere, set it down as a chest
+- Coolers in three tiers that keep your catch fresh: fresh fish sell for more and clean into more
 - Lures you cast far and retrieve (spoons, spinners, crankbaits, jigs, soft baits, swimbaits, poppers and flies),
   with trailers, and seven boss lures
+- Spear fishing: stab or throw a spear at fish near the surface, with eight leisters (fish spears) made for it
 - A Fishing Boat you row, with a passenger seat and a bow holdfast
-- Fishing meads, chum, totems, rare relics and a Fisherman's armour set
+- Fishing meads (from mead bases, like vanilla's), chum, totems, rare relics, a Fisherman's armour set and two angler caps
 - Seven boss fish you summon with boss lures, each with its own weather, music and fight
 - Angler ranks, species mastery with Gold Trophy Plaques, and rare golden and albino catches
 - A Fish Cleaning Table, fish materials, dishes and feasts, and traders who each buy their own catch
@@ -38,9 +43,10 @@ Requires BepInEx 5 and Jötunn 2.30 or newer. Built for Valheim 1.0.20.
 - [[Rods|Rods]]
 - [[Hooks|Hooks]]
 - [[Bait and lures|Bait-and-Lures]]
-- [[Tackle and depth|Tackle]]
+- [[Tackle screen, floats and depth|Tackle]]
 - [[Tackle boxes|Tackle-Boxes]]
 - [[Coolers|Coolers]]
+- [[Spear fishing|Spear-Fishing]]
 - [[Fish|Fish]]
 - [[Boss fish|Boss-Fish]]
 - [[Your catch, materials and dishes|Your-Catch]]

@@ -11,6 +11,8 @@ its three add-ons, built beside it, let it handle the rarer ones:
 | 3 | Brining Barrel | Abyssal Ink, Legendary Scales | Brined Roe (3 roe, 1 oil) | 6 fine wood, 2 iron, 10 Fish Oil |
 | 4 | Drying Line | Cinder Scales, Rime Scales | Dried Fish (3 fillets) | 6 fine wood, 3 red jute, 10 Abyssal Ink |
 
+![The Fish Cleaning Table with its Filleting Knife Rack on the wall and the Brining Barrel beside it](https://raw.githubusercontent.com/trippydatruth/ValheimDeepWaters/main/docs/screenshots/cleaning-table.jpg)
+
 Cleaning fish raises your Fishing skill.
 
 The materials go into rod upgrades, every lure (the boss lures take three of their biome's material), the crafted
@@ -43,7 +45,6 @@ Made from the cleaning table's prepared ingredients at Valheim's own food statio
 | Legendary Scale | Any legendary or boss fish |
 
 Landing a **Trophy-size** fish of any kind also gives a **Trophy Fin**.
-
 
 ## Your catch
 

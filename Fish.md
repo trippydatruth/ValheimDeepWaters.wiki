@@ -7,7 +7,6 @@ also get a weight and size class, plus any extra drops vanilla gives. They bite 
 fish. The vanilla fishing rod and vanilla fishing baits are taken out of the game: no one sells them and
 they can't be crafted.
 
-
 ## Deep Waters fish
 
 28 new fish to catch and eat, plus 3 bait fish. Weights are each species' maximum. Ocean and deep-ocean fish

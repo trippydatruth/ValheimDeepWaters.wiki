@@ -1,9 +1,9 @@
-> **Coming in the next release.** Coolers are finished but not in a released version yet.
-
 ## Coolers
 
 A cooler holds your catch - fish, raw fish, fillets, roe and dried fish - and keeps it fresh. Like a tackle box it
 keeps what's inside wherever it goes, and weighs what's in it.
+
+![The three coolers set down by the water](https://raw.githubusercontent.com/trippydatruth/ValheimDeepWaters/main/docs/screenshots/coolers.jpg)
 
 | Cooler | Made at | Slots | Fresh for | Materials |
 |---|---|---|---|---|

@@ -2,7 +2,7 @@
 
 ### Fish, bait, rods, hooks and buffs
 
-These are defined in `Fish.json`, `Baits.json`, `Rods.json`, `Hooks.json`, `Tackle.json` (weights and leaders) and `Buffs.json` in
+These are defined in `Fish.json`, `Baits.json`, `Rods.json`, `Hooks.json`, `Tackle.json` (reels, lines, weights and leaders) and `Buffs.json` (meads, chum, floats and relics) in
 `BepInEx/config/ValheimDeepWaters/`. They're created on first run, and your edits are never overwritten. When
 an update adds new fish, bait, rods, hooks or buffs, they're added to your files automatically (each one only
 once, so an entry you delete stays deleted). Delete a whole file to get its defaults back.
@@ -16,6 +16,9 @@ The mod's own models ship in a `Models` folder beside its DLL in `BepInEx/plugin
 | `rod` or `rod_<id>` | Rods (one shared model, or one per rod) |
 | `bobber` | The float |
 | `bait_<id>` / `hook_<id>` / `fish_<id>` | That item (fish models also swim in the world) |
+| `tackle_<id>` / `buff_<id>` | Reels, lines, weights and leaders / floats, meads, chum and relics as items |
+| `float_<id>` | A float on the line |
+| `leister_<tier>` | A leister (fitted onto the vanilla spear it's made from) |
 | `pickable_worm` | Wriggling soil |
 | `fly` | Flies (without one, Valheim's own flies effect is used) |
 
@@ -30,7 +33,7 @@ Sizing: every model is used at **exactly its size in Unity** - 1 unit = 1 metre,
 in its prefab (the root included). Nothing is resized, so build each model at the size you want it in game:
 model in metres in Blender (Metric, Unit Scale 1), apply all transforms, export FBX with Apply Scalings "FBX
 All", -Z Forward, Y Up and Apply Transform, and import in Unity with Scale Factor 1 and Convert Units on. Face
-models forward along +Z. With debug logging on (see Troubleshooting), the log shows each model's final size in metres.
+models forward along +Z. With debug logging on (see [[Troubleshooting|Multiplayer]]), the log shows each model's final size in metres.
 
 Icons:
 - A `<name>_icon.png` in the folder becomes that item's icon.

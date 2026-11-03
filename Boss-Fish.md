@@ -4,11 +4,13 @@ Seven legendaries are named after Valheim's bosses, and they're boss fights. The
 summon one with a **lure** carved from that boss's trophy (or, for Kall Fimbulbringer, his Crown Jewel), cast in the
 right water at the right time.
 
-![Casting the Antler Lure: lightning stirs beneath the river](https://raw.githubusercontent.com/trippydatruth/ValheimDeepWaters/main/docs/screenshots/boss-summon.jpg)
+![Casting the Chitin Lure: something vast uncoils in the deep](https://raw.githubusercontent.com/trippydatruth/ValheimDeepWaters/main/docs/screenshots/boss-summon.jpg)
 
-![Fighting the Eikthyr Elver, with its health bar and phases](https://raw.githubusercontent.com/trippydatruth/ValheimDeepWaters/main/docs/screenshots/boss-fight.jpg)
+![The Queen Eel hooked, with its boss bar](https://raw.githubusercontent.com/trippydatruth/ValheimDeepWaters/main/docs/screenshots/boss-fight.jpg)
 
-![The Eikthyr Elver landed](https://raw.githubusercontent.com/trippydatruth/ValheimDeepWaters/main/docs/screenshots/boss-landed.jpg)
+![The Queen Eel dives for the deep in its last phase, tearing line off the reel](https://raw.githubusercontent.com/trippydatruth/ValheimDeepWaters/main/docs/screenshots/boss-phase.jpg)
+
+![The Queen Eel landed: a legendary catch, its trophy and Queen's Fangs](https://raw.githubusercontent.com/trippydatruth/ValheimDeepWaters/main/docs/screenshots/boss-landed.jpg)
 
 | Boss fish | Lure | Where | When |
 |---|---|---|---|

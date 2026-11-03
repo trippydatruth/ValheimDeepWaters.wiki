@@ -7,8 +7,9 @@
 | Flies | Swarms along rivers, lakes and the coast in dry weather (fireflies at night); walk up and use one to catch it |
 | Leeches | Dropped by swamp leeches |
 | Minnows, Large Baitfish, Shrimp, Live Bluegill | Catch them as small fish with worms, grubs or flies on a Tiny hook; they swim in schools where they live (bluegill in Meadows lakes, on worms and grubs) |
-| Abyssal, Frost and Runed bait | Crafted at the cauldron or forge |
+| Abyssal and Frost bait | Crafted at the cauldron |
 | Northern Bait | Crafted at the cauldron (seal blubber and lingonberries); the Deep North's fish want it |
+| Cut Bait | Cut at the Fish Cleaning Table from any one Live Minnow, Large Live Baitfish or Live Bluegill (makes 3) |
 
 Wriggling soil only grows in parts of the world generated after installing the mod.
 
@@ -30,10 +31,10 @@ cast tells you when nothing in that water goes for yours. You need bait (or a lu
 | Abyssal Bait | Anglerfish, Bonemaw, Jotunn Perch, Magmafish, Halibut |
 | Frost Bait | Tetra, Frost Char, Salmon, Fenringfin |
 | Northern Bait | Salmon, Rimejaw Cod, Glacier Grayling, Frost Sculpin |
-| Runed Bait | Odin's Eye, Thor's Hammerhead, Moder Scale Fish, Yagluth Gill, Fenringfin |
+| Cut Bait | Catfish, Bass, Halibut, Lingcod, Sea Bass, Coral Cod |
+| Runed Lure | Odin's Eye, Thor's Hammerhead, Moder Scale Fish, Yagluth Gill, Fenringfin (a lure: it carries its own hook) |
 
 Deep Waters replaces vanilla fishing: the vanilla rod and baits aren't sold or crafted, and the vanilla rod can't be used.
-
 
 ## Lures and trailers
 
@@ -68,9 +69,11 @@ strains the line less); Shift reels at full speed.
 | Bone Jig | Jig, takes a trailer | Lingcod, halibut, grouper (1–30 kg) | Forge 3, Large Hook |
 | Silver Swimbait | Swimbait | Big pike, tuna, grouper, halibut (2–40 kg) | Forge 4, Heavy Hook |
 | Linen Popper | Topwater | Pike, trollfish, mackerel (0.5–20 kg) | Forge 4, Heavy Hook |
+| Sparkler Popper | Topwater; after dark it fizzes and lights the water, and fish come sooner | Pike, trollfish, mackerel (0.3–12 kg) | Forge 1, Hildir's Sparkler, Medium Hook |
 | Ice Spoon | Spoon | Salmon, grayling, char (0.5–20 kg) | Forge 4, Heavy Hook |
 | Frostcore Jig | Jig, takes a trailer | Rimejaw cod, sculpin (1–60 kg) | Black forge 2, Giant Hook |
 
 A **trailer** (Curly Tail, Boar Rind, Feather Skirt) brings fish of its own and makes the lure's fish keener.
 Lures are mid-game tackle: each is made at the forge with a hook in the recipe. Lures and trailers are only used
-up when a fish is hooked. The boss lures work the same way (they need a hook too), but only their boss answers them.
+up when a fish is hooked. The boss lures work the same way, but only their boss answers them. The Runed Lure is
+a lure for legendaries: no hook needed.

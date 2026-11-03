@@ -9,7 +9,6 @@ Every player needs the mod, the same version as the server (the game checks when
   is announced to the whole server.
 - **Per player:** the fight HUD, flies and rain worms only show for the player who has them.
 
-
 ## Troubleshooting
 
 The mod writes a few lines to the BepInEx log when it starts, plus warnings if something is missing. For a
