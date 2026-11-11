@@ -49,3 +49,7 @@ The **Rod Holder** (Workbench: Wood 4, Leather scraps 2) is a forked stake for t
 with its line out and the line keeps fishing while you do something else; you can run several at once. When a fish
 bites, everyone nearby is told, a circle hook sets itself, and anyone can take the rod up and fight it. The **Rod
 Rack** (Workbench: Fine wood 8, Iron 2, Leather scraps 4) stores ten rods.
+
+![Three rods set in Rod Holders on the bank at night, their lines out](https://raw.githubusercontent.com/trippydatruth/ValheimDeepWaters/main/docs/screenshots/rod-holders.jpg)
+
+![A Rod Rack holding ten rods](https://raw.githubusercontent.com/trippydatruth/ValheimDeepWaters/main/docs/screenshots/rod-rack.jpg)
