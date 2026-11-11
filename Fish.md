@@ -9,7 +9,7 @@ they can't be crafted.
 
 ## Deep Waters fish
 
-28 new fish to catch and eat, plus 3 bait fish. Weights are each species' maximum. Ocean and deep-ocean fish
+31 new fish to catch and eat, plus 3 bait fish. Weights are each species' maximum. Ocean and deep-ocean fish
 bite in any sea; fresh-water fish only in their biomes.
 
 **Fresh water**
@@ -25,6 +25,14 @@ bite in any sea; fresh-water fish only in their biomes.
 | Channel Catfish | Lake, river | Black Forest, Swamp | 20 kg |
 | Glacier Grayling | River | Deep North | 3 kg |
 | Frost Sculpin | Lake | Deep North | 4 kg |
+
+**Under the ice** (bite only through a hole in the ice; see [Ice fishing](Ice-Fishing))
+
+| Fish | Biomes | Max |
+|---|---|---|
+| Lake Whitefish | Mountain, Deep North | 5 kg |
+| Burbot (at night, on the bottom) | Mountain, Deep North | 8 kg |
+| Ice King Trout (legendary) | Deep North | 40 kg |
 
 **Ocean**
 
@@ -59,6 +67,7 @@ bite in any sea; fresh-water fish only in their biomes.
 | Yagluth Gill | Deep ocean | 100 kg |
 | Moder Scale Fish | Deep ocean | 180 kg |
 | Fimbul Salmon | Deep North river | 250 kg |
+| Ice King Trout | Deep North lake, under the ice | 40 kg |
 
 **Bait fish** (land as bait instead of food; use a Tiny hook)
 

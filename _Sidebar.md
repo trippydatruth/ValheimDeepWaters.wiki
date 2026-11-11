@@ -8,6 +8,7 @@
 - [[Tackle boxes|Tackle-Boxes]]
 - [[Coolers|Coolers]]
 - [[Spear fishing|Spear-Fishing]]
+- [[Ice fishing, shelters and rod holders|Ice-Fishing]]
 - [[Fish|Fish]]
 - [[Boss fish|Boss-Fish]]
 - [[Your catch, materials and dishes|Your-Catch]]

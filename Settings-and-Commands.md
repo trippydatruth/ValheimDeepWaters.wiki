@@ -28,4 +28,4 @@ These need `devcommands`, like Valheim's own spawn command.
 - `vdw_debug bite`: the next cast gets a bite straight away.
 - `vdw_debug listrods | listhooks | listbait | listfish | listbuffs`: lists the item ids.
 - `vdw_debug resetlog`: clears your catch log.
-- `vdw_debug tokens`: exports the mod's text for translating (see Translations on [[Customising|Customising]]).
+- `vdw_debug tokens`: exports the mod's text for translating (see Translations below).

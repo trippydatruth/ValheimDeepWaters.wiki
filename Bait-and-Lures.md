@@ -72,6 +72,8 @@ strains the line less); Shift reels at full speed.
 | Sparkler Popper | Topwater; after dark it fizzes and lights the water, and fish come sooner | Pike, trollfish, mackerel (0.3–12 kg) | Forge 1, Hildir's Sparkler, Medium Hook |
 | Ice Spoon | Spoon | Salmon, grayling, char (0.5–20 kg) | Forge 4, Heavy Hook |
 | Frostcore Jig | Jig, takes a trailer | Rimejaw cod, sculpin (1–60 kg) | Black forge 2, Giant Hook |
+| Grub Jig | Jig for ice holes, takes a trailer | Whitefish, burbot, char, sculpin (0.3–8 kg) | Forge 3, Medium Hook (makes 2) |
+| Rime Jig | Jig for ice holes | Ice King Trout, burbot, rimejaw cod (2–45 kg) | Black forge 2, Large Hook |
 
 A **trailer** (Curly Tail, Boar Rind, Feather Skirt) brings fish of its own and makes the lure's fish keener.
 Lures are mid-game tackle: each is made at the forge with a hook in the recipe. Lures and trailers are only used

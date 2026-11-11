@@ -37,11 +37,11 @@ Made from the cleaning table's prepared ingredients at Valheim's own food statio
 |---|---|
 | Fish Scales | Perch, Bluegill, Trout, Largemouth Bass, Greydwarf Goby, Pike |
 | Fish Oil | Trollfish, Channel Catfish, Mackerel, Sea Bass, Giant Herring, Surtling Sardine |
-| Spiny Fins | Tetra, Frost Char, Coral Cod, Pufferfish, Serpentfin |
+| Spiny Fins | Tetra, Frost Char, Coral Cod, Pufferfish, Serpentfin, Lake Whitefish |
 | Fish Roe | Tuna, Grouper, Halibut, Lingcod |
 | Abyssal Ink | Anglerfish, Mistfin, Bonemaw, Jotunn Perch |
 | Cinder Scales | Magmafish |
-| Rime Scales | Northern Salmon, Rimejaw Cod, Glacier Grayling, Frost Sculpin |
+| Rime Scales | Northern Salmon, Rimejaw Cod, Glacier Grayling, Frost Sculpin, Burbot |
 | Legendary Scale | Any legendary or boss fish |
 
 Landing a **Trophy-size** fish of any kind also gives a **Trophy Fin**.

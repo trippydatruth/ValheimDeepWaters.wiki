@@ -17,7 +17,7 @@ goes: your inventory, a chest, your grave. It weighs what's in it.
 | Charred Tackle Box | Ashlands | bought from Hildir | 35 |
 | Rime-Crusted Tackle Box | Deep North | bought from Hildir | 40 |
 
-The last three are Hildir's own make: she sells each once you've brought back the one she lost in that biome (see [[Traders|Traders]]).
+The last three are Hildir's own make: she sells each once you've brought back the one she lost in that biome (below).
 
 Wear it in the utility slot: it's carried by its handle in your right hand when that hand is free, at your hip
 otherwise. Press `K` to open it, and `Shift+K` to set it down as a chest whose lid opens for anyone using it; `E`

@@ -6,7 +6,7 @@ Her wares go into fishing:
 |---|---|
 | Pungent Pebbles | **Stinkbait** (cauldron): catfish, trollfish, pike, mistfin and bass love it |
 | Fresh Seaweed | **Seaweed Chum** (cauldron 2): more, keener fish for 6 minutes |
-| Candle Wick | **Lantern Float** (workbench 2): a candle-lit float; fish bite 50% sooner at night (see [[Floats|Tackle#floats]]) |
+| Candle Wick | **Lantern Float** (workbench 2): a candle-lit float; fish bite 50% sooner at night (see Floats) |
 | Love Potion | **Spawning Musk** (a mead base at the Mead Ketill, fermented): legendary fish 50% more likely for 10 minutes |
 | Powdered Dragon Eggshell | Major Steady-Hand Tonic |
 | Toadstool | Major Troll-Grip Mead |

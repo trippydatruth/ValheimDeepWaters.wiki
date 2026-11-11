@@ -33,7 +33,7 @@ Sizing: every model is used at **exactly its size in Unity** - 1 unit = 1 metre,
 in its prefab (the root included). Nothing is resized, so build each model at the size you want it in game:
 model in metres in Blender (Metric, Unit Scale 1), apply all transforms, export FBX with Apply Scalings "FBX
 All", -Z Forward, Y Up and Apply Transform, and import in Unity with Scale Factor 1 and Convert Units on. Face
-models forward along +Z. With debug logging on (see [[Troubleshooting|Multiplayer]]), the log shows each model's final size in metres.
+models forward along +Z. With debug logging on (see Troubleshooting), the log shows each model's final size in metres.
 
 Icons:
 - A `<name>_icon.png` in the folder becomes that item's icon.
