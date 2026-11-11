@@ -19,6 +19,9 @@ Several fish are built on models from Sketchfab, used under their licences:
 | Largemouth Bass | [Model 67A - Largemouth Bass](https://sketchfab.com/3d-models/model-67a-largemouth-bass-e60c457636b640629747c19feac4906c) | DigitalLife3D | CC BY-NC |
 | Bluegill | [Model 70A - Bluegill](https://sketchfab.com/3d-models/model-70a-bluegill-3f4665f558fc4bcab1b460e5f33666d3) | DigitalLife3D | CC BY-NC |
 | Sea Bass | [Perch Weever Sea Bass Fish](https://sketchfab.com/3d-models/perch-weever-sea-bass-fish-88a88ea2e8954f99ac153231e3a25d01) | boxgizmo | Sketchfab Standard |
+| Burbot | [burbot fish](https://sketchfab.com/3d-models/burbot-fish-89a1f40dac9a43618c17013eeb2609c7) | OldYakutHunter | CC BY |
+| Lake Whitefish | [Whitefish](https://sketchfab.com/3d-models/whitefish-d87cbe0733a64de5aedf5101f80e2cd9) | ucdavisterc | CC BY |
+| Ice King Trout | [Lake Trout](https://sketchfab.com/3d-models/lake-trout-e5387e5e576343489d85212315c023c6) | ucdavisterc | CC BY-NC |
 
 Other models used:
 

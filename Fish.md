@@ -34,6 +34,8 @@ bite in any sea; fresh-water fish only in their biomes.
 | Burbot (at night, on the bottom) | Mountain, Deep North | 8 kg |
 | Ice King Trout (legendary) | Deep North | 40 kg |
 
+![The three ice fish: the Burbot, the Lake Whitefish and the legendary Ice King Trout](https://raw.githubusercontent.com/wiki/trippydatruth/ValheimDeepWaters/images/ice-fish.jpg)
+
 **Ocean**
 
 | Fish | Max |
